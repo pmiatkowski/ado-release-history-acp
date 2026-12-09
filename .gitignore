@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.pem
+*.key
+*.pfx
+.env
+.env.*
+test-results/
+
+*.code-workspace
