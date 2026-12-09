@@ -10,6 +10,7 @@
   "scripts": {
     "check": "tsc --noEmit",
     "build": "npm run check && vite build --outDir dist/client",
+    "prestart": "npm run build",
     "start": "node src/server/index.ts",
     "test": "node --test tests/report.test.ts",
     "test:browser": "node --test tests/browser.test.ts"

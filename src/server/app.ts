@@ -70,7 +70,7 @@ export function createLocalServer(options: { webRoot: string; fetcher?: typeof f
       let bytes: Buffer;
       try { bytes = await readFile(join(options.webRoot, file)); }
       catch (error) {
-        if (error instanceof Error && "code" in error && error.code === "ENOENT") throw new AppError(404, "Application asset not found. Run npm run build first.");
+        if (error instanceof Error && "code" in error && error.code === "ENOENT") throw new AppError(404, "Application asset not found. Refresh the page or restart the app with npm start.");
         throw error;
       }
       res.writeHead(200, { "Content-Type": contentTypes[file.split(".").pop()!]! });
